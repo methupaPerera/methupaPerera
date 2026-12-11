@@ -1,9 +1,9 @@
 <h1 align="center">
-  Hello, I'm Methupa! 
+  Hello, I'm Methupa..! 👋
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32px" alt="Waving Hand" />
 </h1>
 
-<h3 align="center">Progress Over Perfection. Always... 🍃</h3>
+<h3 align="center">Progress Over Perfection. Always...🍃</h3>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1645a288-93d7-4c84-ab9b-bada9191dc88" alt="Methupa Perera" width="110" style="border-radius: 50%;" />
@@ -39,7 +39,7 @@
 ```typescript
 const methupa = {
     role: "Full Stack Developer",
-    passions: ["Technology", "Fitness", "Music", "Nature"],
+    passions: ["Technology", "Fitness", "Music", "Traveling"],
     instrument: "Bass Guitar 🎸",
     favoriteAnimal: "Cats 🐱",
     motto: "Progress Over Perfection",
@@ -67,7 +67,7 @@ const methupa = {
 ## 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,nextjs,react,tailwind,bootstrap,python,flask,django,php,mysql,mongodb,git,postman,photoshop&perline=6" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,nextjs,react,tailwind,bootstrap,python,flask,php,mysql,mongodb,wordpress,git,docker,aws,postman,photoshop&perline=6" />
 </p>
 
 <p align="center">
